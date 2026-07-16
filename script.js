@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             project: 'salessavvy',
             src: 'assets/project_salessavvy.png',
-            title: 'Sales Savvy | Sales Management Dashboard UI Mockup'
+            title: 'Sales Savvy | E-Commerce Delivery Web Application UI Mockup'
         }
     ];
 
