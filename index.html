@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramya | Full Stack Developer Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Personal portfolio of Ramya, a passionate Full Stack Developer with a background in Food Technology. Expert in React, Django, Java Spring Boot, JavaScript, Python, SQL, and REST APIs.">
+    <meta name="keywords" content="Ramya, Full Stack Developer, React, Django, Java Spring Boot, Python, SQL, Software Engineer, Portfolio, Food Technology transition to IT">
+    <meta name="author" content="Ramya">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ramya | Full Stack Developer Portfolio">
+    <meta property="og:description" content="Explore projects, skills, and experience of Ramya, a Full Stack Developer specializing in modern web applications.">
+    <meta property="og:image" content="assets/profile_avatar.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Ramya | Full Stack Developer Portfolio">
+    <meta property="twitter:description" content="Explore projects, skills, and experience of Ramya, a Full Stack Developer specializing in modern web applications.">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="preloader-content">
+            <div class="spinner"></div>
+            <h2 class="preloader-text">RAMYA</h2>
+        </div>
+    </div>
+
+    <!-- Background Gradient Glowing Effects -->
+    <div class="bg-animation" aria-hidden="true">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <a href="#home">RAMYA<span>.</span></a>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <!-- Theme Toggle Switch -->
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light and dark mode">
+                <i class="fas fa-moon moon-icon"></i>
+                <i class="fas fa-sun sun-icon"></i>
+            </button>
+            <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="view-section hero-section">
+            <div class="hero-container">
+                <div class="hero-text-content">
+                    <span class="greeting-badge">Hi there! 👋</span>
+                    <h1 class="hero-name">I'm <span>Ramya</span></h1>
+                    <h2 class="hero-title">Full Stack Developer</h2>
+                    <p class="hero-subtitle">Building scalable web applications using React, Django, Java Spring Boot, and modern web technologies.</p>
+                    <div class="hero-cta-buttons">
+                        <a href="#projects" class="btn primary-btn"><i class="fas fa-briefcase"></i> View Projects</a>
+                        <a href="Ramya_Resume.pdf" download="Ramya_Resume.pdf" class="btn secondary-btn"><i class="fas fa-download"></i> Download Resume</a>
+                        <a href="#contact" class="btn outline-btn"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual-content">
+                    <div class="profile-frame">
+                        <div class="profile-glow"></div>
+                        <img src="assets/profile_avatar.png" alt="Ramya - Full Stack Developer Profile Photo" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-hint">
+                <a href="#about" aria-label="Scroll down to About section">
+                    <div class="mouse-icon">
+                        <div class="wheel"></div>
+                    </div>
+                    <span>Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="view-section section-padding">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-card glass reveal">
+                        <div class="about-icon-wrapper">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <h3>My Journey</h3>
+                        <p>I am a passionate Full Stack Developer with a background in <strong>Food Technology</strong>. Having spent significant time understanding operational workflows, I discovered a strong interest in software engineering and problem-solving through code.</p>
+                        <p>To successfully transition, I completed intensive Full Stack Development training. I enjoy building responsive frontends and structuring scalable backends, translating complex business requirements into elegant applications.</p>
+                    </div>
+                    <div class="about-highlights-grid">
+                        <div class="highlight-card glass reveal delay-1">
+                            <div class="hl-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h4>B.Tech Food Tech</h4>
+                            <p>Process-oriented logical mindset and detailed analytical background.</p>
+                        </div>
+                        <div class="highlight-card glass reveal delay-2">
+                            <div class="hl-icon"><i class="fas fa-code"></i></div>
+                            <h4>Developer Mindset</h4>
+                            <p>Specialized in React, Python Django, and Java Spring Boot systems.</p>
+                        </div>
+                        <div class="highlight-card glass reveal delay-3">
+                            <div class="hl-icon"><i class="fas fa-lightbulb"></i></div>
+                            <h4>Problem Solver</h4>
+                            <p>Focused on clean code, solid database structures, and high performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="view-section section-padding">
+            <div class="container">
+                <h2 class="section-title">Skills & Expertise</h2>
+                
+                <div class="skills-wrapper">
+                    <!-- Frontend Skills -->
+                    <div class="skills-category-card glass reveal">
+                        <h3 class="category-title"><i class="fas fa-desktop"></i> Frontend</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="90%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>CSS3</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="85%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="80%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React</span>
+                                    <span>78%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="78%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Responsive Design</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="88%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Skills -->
+                    <div class="skills-category-card glass reveal delay-1">
+                        <h3 class="category-title"><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="80%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Django</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="75%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="70%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Spring Boot</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="70%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>REST API</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="82%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database Skills -->
+                    <div class="skills-category-card glass reveal delay-2">
+                        <h3 class="category-title"><i class="fas fa-database"></i> Database</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL</span>
+                                    <span>78%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="78%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>SQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="80%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Workflow Skills -->
+                    <div class="skills-category-card glass reveal delay-3">
+                        <h3 class="category-title"><i class="fas fa-tools"></i> Tools & Tools</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git & GitHub</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="85%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>VS Code</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="90%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Postman</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="80%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Maven</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress" data-width="70%" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="view-section section-padding">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                
+                <!-- Filter Controls -->
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid-container">
+                    
+                    <!-- Feasto Project -->
+                    <article class="project-card glass reveal" data-category="fullstack">
+                        <div class="project-thumbnail">
+                            <img src="assets/project_feasto.png" alt="Feasto Food Delivery App mockup" class="project-img lightbox-trigger" data-project="feasto">
+                            <div class="project-overlay" aria-hidden="true">
+                                <span class="zoom-icon"><i class="fas fa-search-plus"></i> View Screenshot</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-badge">Full Stack</span>
+                            <h3>Feasto</h3>
+                            <p class="project-desc">A food delivery web application that allows users to browse restaurants, order food, manage their cart, and track orders. Designed with a responsive interface and scalable backend architecture.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> User Authentication & profiles</li>
+                                    <li><i class="fas fa-check-circle"></i> Dynamic restaurant listings</li>
+                                    <li><i class="fas fa-check-circle"></i> Real-time cart management</li>
+                                    <li><i class="fas fa-check-circle"></i> Comprehensive order tracking</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>JavaScript</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="#" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn secondary-btn btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- TaskMan Project -->
+                    <article class="project-card glass reveal delay-1" data-category="frontend">
+                        <div class="project-thumbnail">
+                            <img src="assets/project_taskman.png" alt="TaskMan Kanban board mockup" class="project-img lightbox-trigger" data-project="taskman">
+                            <div class="project-overlay" aria-hidden="true">
+                                <span class="zoom-icon"><i class="fas fa-search-plus"></i> View Screenshot</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-badge">Frontend</span>
+                            <h3>TaskMan</h3>
+                            <p class="project-desc">A responsive task management application that enables users to organize daily activities efficiently with a clean, dynamic, and interactive user interface.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> Fast Add/Edit/Delete tasks</li>
+                                    <li><i class="fas fa-check-circle"></i> Interactive checklists & statuses</li>
+                                    <li><i class="fas fa-check-circle"></i> Responsive layout for all devices</li>
+                                    <li><i class="fas fa-check-circle"></i> Modern stateful React components</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>JavaScript</span>
+                                <span>CSS3</span>
+                                <span>HTML5</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="#" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn secondary-btn btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Sales Savvy Project -->
+                    <article class="project-card glass reveal delay-2" data-category="fullstack backend">
+                        <div class="project-thumbnail">
+                            <img src="assets/project_salessavvy.png" alt="Sales Savvy Dashboard mockup" class="project-img lightbox-trigger" data-project="salessavvy">
+                            <div class="project-overlay" aria-hidden="true">
+                                <span class="zoom-icon"><i class="fas fa-search-plus"></i> View Screenshot</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-badge">Full Stack / Backend</span>
+                            <h3>Sales Savvy</h3>
+                            <p class="project-desc">A sales management application developed using Java Spring Boot that manages customers, products, orders, and sales reports with secure backend APIs.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> Secure Customer & Product databases</li>
+                                    <li><i class="fas fa-check-circle"></i> Automated Sales and Order tracking</li>
+                                    <li><i class="fas fa-check-circle"></i> Dynamic and functional REST APIs</li>
+                                    <li><i class="fas fa-check-circle"></i> Database integration (MySQL)</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>MySQL</span>
+                                <span>REST API</span>
+                                <span>CSS3</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="#" class="btn primary-btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn secondary-btn btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="experience" class="view-section section-padding">
+            <div class="container">
+                <h2 class="section-title">Experience Timeline</h2>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date">Nov 2025 - Present</span>
+                            <h3>Full Stack Development Training</h3>
+                            <span class="timeline-subtitle">Aspiring Developer Transition Program</span>
+                            <p>Underwent extensive hands-on web application building projects. Developed, deployed, and tested multiple projects using the complete modern developer suite.</p>
+                            <div class="timeline-topics">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>React</span>
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>SQL</span>
+                                <span>REST APIs</span>
+                                <span>Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="view-section section-padding">
+            <div class="container">
+                <div class="edu-cert-grid">
+                    
+                    <!-- Education Column -->
+                    <div class="edu-section reveal">
+                        <h2 class="section-title left-align">Education</h2>
+                        <div class="edu-list">
+                            <div class="edu-card glass">
+                                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <span class="edu-year">Completed</span>
+                                <h3>Full Stack Development Training</h3>
+                                <p>Comprehensive training on frontend framework architectures, backend systems, database logic, API integrations, and collaborative developer workflows.</p>
+                            </div>
+                            <div class="edu-card glass">
+                                <div class="edu-icon"><i class="fas fa-university"></i></div>
+                                <span class="edu-year">Graduated</span>
+                                <h3>Bachelor of Technology</h3>
+                                <span class="edu-major">Food Technology</span>
+                                <p>Gained strong training in analytical process models, standard operating procedures, logical troubleshooting, quality metrics, and structured research methodologies.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications Column -->
+                    <div class="cert-section reveal delay-1">
+                        <h2 class="section-title left-align">Certifications</h2>
+                        <div class="cert-grid">
+                            <div class="cert-card glass">
+                                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                                <h3>Full Stack Development</h3>
+                                <p>Verified competency in full cycle application design and implementation.</p>
+                            </div>
+                            <div class="cert-card glass">
+                                <div class="cert-icon"><i class="fab fa-react"></i></div>
+                                <h3>React Framework</h3>
+                                <p>Proficiency in component states, hooks, and responsive interfaces.</p>
+                            </div>
+                            <div class="cert-card glass">
+                                <div class="cert-icon"><i class="fab fa-python"></i></div>
+                                <h3>Django Backend</h3>
+                                <p>Expertise in Django models, MVT framework, structures, and routing.</p>
+                            </div>
+                            <div class="cert-card glass">
+                                <div class="cert-icon"><i class="fab fa-java"></i></div>
+                                <h3>Java Coding</h3>
+                                <p>Expertise in Object Oriented programming and core structures.</p>
+                            </div>
+                            <div class="cert-card glass">
+                                <div class="cert-icon"><i class="fas fa-leaf"></i></div>
+                                <h3>Spring Boot</h3>
+                                <p>Proficiency in Spring APIs, security layers, and enterprise services.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="view-section section-padding">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-panel glass reveal">
+                        <h3>Connect With Me</h3>
+                        <p>Feel free to reach out to discuss job opportunities, collaboration projects, or just to say hello!</p>
+                        
+                        <div class="info-list">
+                            <a href="mailto:ramyasulochana10@gmail.com" class="info-item">
+                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="info-details">
+                                    <span>Email Me</span>
+                                    <strong>ramyasulochana10@gmail.com</strong>
+                                </div>
+                            </a>
+                            <a href="https://linkedin.com/in/ramya" target="_blank" rel="noopener noreferrer" class="info-item">
+                                <div class="info-icon"><i class="fab fa-linkedin"></i></div>
+                                <div class="info-details">
+                                    <span>LinkedIn</span>
+                                    <strong>linkedin.com/in/ramya</strong>
+                                </div>
+                            </a>
+                            <a href="https://github.com/ramya" target="_blank" rel="noopener noreferrer" class="info-item">
+                                <div class="info-icon"><i class="fab fa-github"></i></div>
+                                <div class="info-details">
+                                    <span>GitHub Profile</span>
+                                    <strong>github.com/ramya</strong>
+                                </div>
+                            </a>
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="info-details">
+                                    <span>Call Me</span>
+                                    <strong>+91 98765 43210</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel glass reveal delay-1">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="form-name" placeholder="Your Name" required autocomplete="name">
+                                        <i class="fas fa-user input-icon"></i>
+                                    </div>
+                                    <span class="error-msg" id="name-error">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email</label>
+                                    <div class="input-wrapper">
+                                        <input type="email" id="form-email" placeholder="Your Email" required autocomplete="email">
+                                        <i class="fas fa-envelope input-icon"></i>
+                                    </div>
+                                    <span class="error-msg" id="email-error">Enter a valid email address</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <div class="input-wrapper">
+                                    <textarea id="form-message" rows="5" placeholder="Your message here..." required></textarea>
+                                    <i class="fas fa-comment-alt input-icon textarea-icon"></i>
+                                </div>
+                                <span class="error-msg" id="message-error">Message cannot be empty</span>
+                            </div>
+                            <button type="submit" class="btn primary-btn submit-btn" id="submit-btn">
+                                <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <a href="#home">RAMYA<span>.</span></a>
+            </div>
+            <p class="footer-tagline">Full Stack Developer with a background in Food Technology.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/ramya" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/ramya" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:ramyasulochana10@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="copyright">&copy; <span id="year"></span> Ramya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Screenshot Gallery Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Project Screenshot Viewer">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Screenshot"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Screenshot"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Project Screenshot Enlarged">
+            <div id="lightbox-caption" class="lightbox-caption">Project Mockup Caption</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
